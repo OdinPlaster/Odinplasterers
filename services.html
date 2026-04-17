@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Services | Odin Plasterers</title>
+<style>
+:root {
+--primary: #000000;    /* Deep Black */
+--accent: #D4AF37;     /* Rich Gold */
+--light: #111111;      /* Dark Grey Sections */
+--text: #e0c989;       /* Light Gold Text */
+--border: #b8860b;     /* Darker Gold for borders */
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { 
+font-family: 'Segoe UI', sans-serif; 
+background: var(--primary); 
+color: var(--text); 
+line-height: 1.6; 
+/* Background texture + Logo watermark */
+background-image: 
+    url('https://www.transparenttextures.com/patterns/black-paper.png'),
+    url('https://i.postimg.cc/qqgDj06s/1B3C9FBD-508A-47C6-99AA-59847FA3393B.png');
+background-repeat: repeat, no-repeat;
+background-position: top left, center center;
+background-size: auto, 40%;
+background-attachment: fixed, fixed;
+position: relative;
+}
+
+/* Dark overlay */
+body::before {
+content: '';
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: rgba(0,0,0,0.85);
+z-index: -1;
+}
+
+h1, h2, h3 { text-transform: uppercase; letter-spacing: 2px; color: var(--accent); font-weight: 900; }
+
+/* --- Header --- */
+header { 
+background: rgba(0,0,0,0.9); 
+padding: 1rem 5%; 
+display: flex; 
+justify-content: space-between; 
+align-items: center; 
+position: sticky; 
+top: 0; 
+z-index: 100; 
+border-bottom: 2px solid var(--border);
+box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+}
+
+.logo-container {
+height: 70px;
+}
+
+.logo-container img {
+height: 100%;
+width: auto;
+}
+
+nav a { 
+color: var(--text); 
+text-decoration: none; 
+margin-left: 25px; 
+font-weight: 600;
+text-transform: uppercase;
+font-size: 0.9rem;
+transition: color 0.3s;
+}
+
+nav a:hover { color: var(--accent); text-shadow: 0 0 10px rgba(212, 175, 55, 0.5); }
+
+/* --- Page Title --- */
+.page-header {
+padding: 80px 5%;
+text-align: center;
+background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7));
+border-bottom: 2px solid var(--border);
+}
+
+.page-header h1 {
+font-size: 3rem;
+margin-bottom: 15px;
+}
+
+.page-header p {
+font-size: 1.2rem;
+max-width: 800px;
+margin: 0 auto;
+color: #ddd;
+}
+
+/* --- Service Sections --- */
+.service-section {
+padding: 60px 5%;
+max-width: 1000px;
+margin: 0 auto;
+background: rgba(17, 17, 17, 0.8);
+margin-top: 30px;
+border-radius: 8px;
+border: 1px solid var(--border);
+scroll-margin-top: 100px; /* So it doesn't hide under menu when clicked */
+}
+
+.service-section h2 {
+font-size: 2rem;
+margin-bottom: 20px;
+border-bottom: 1px solid var(--border);
+padding-bottom: 10px;
+text-align: center;
+}
+
+.service-section p {
+color: #ccc;
+font-size: 1.1rem;
+line-height: 1.8;
+margin-bottom: 25px;
+}
+
+/* --- Images Style --- */
+.service-image {
+width: 100%;
+height: auto;
+border-radius: 8px;
+margin: 15px 0;
+border: 2px solid var(--border);
+box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.before-after {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 20px;
+margin-top: 20px;
+}
+
+.before-after img {
+width: 100%;
+height: 220px;
+object-fit: cover;
+border-radius: 8px;
+border: 2px solid var(--border);
+}
+
+.before-after .label {
+text-align: center;
+font-weight: bold;
+color: var(--accent);
+margin-bottom: 5px;
+text-transform: uppercase;
+font-size: 0.9rem;
+}
+
+/* --- Footer --- */
+footer { 
+text-align: center; 
+padding: 25px; 
+font-size: 0.9rem; 
+background: #000; 
+color: #666;
+border-top: 1px solid #222;
+margin-top: 50px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo-container">
+    <img src="https://i.postimg.cc/qqgDj06s/1B3C9FBD-508A-47C6-99AA-59847FA3393B.png" alt="Odin Plasterers Logo">
+</div>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="index.html#about">About</a>
+    <a href="services.html">Services</a>
+    <a href="index.html#gallery">Gallery</a>
+    <a href="index.html#contact">Contact</a>
+</nav>
+</header>
+
+<div class="page-header">
+<h1>Our Professional Services</h1>
+<p><strong>With over 50 years combined experience</strong>, we deliver expert plastering, rendering, and finishing services. From small repairs to large projects, we ensure high-quality workmanship, attention to detail, and a finish you can trust.</p>
+</div>
+
+<!-- Service 1: Skimming -->
+<div id="skimming" class="service-section">
+<h2>Skimming & Interior Walls</h2>
+<img src="https://images.unsplash.com/photo-1618221199963-5a7d11cc7d23?w=800&q=80" alt="Professional wall skimming" class="service-image">
+<p>We specialise in applying a thin, smooth layer of plaster to walls and ceilings, creating a perfectly flat and seamless finish ready for painting or wallpapering. Whether you're renovating existing rooms or working on new builds, our skimming ensures a clean, professional look with no imperfections.</p>
+
+<div class="before-after">
+    <div>
+        <div class="label">Before</div>
+        <img src="https://images.unsplash.com/photo-1581858612848-791f22540705?w=400&q=80" alt="Before - rough uneven wall">
+    </div>
+    <div>
+        <div class="label">After</div>
+        <img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=400&q=80" alt="After - perfectly smooth wall">
+    </div>
+</div>
+</div>
+
+<!-- Service 2: Rendering -->
+<div id="rendering" class="service-section">
+<h2>Rendering</h2>
+<img src="https://images.unsplash.com/photo-1560518843-96a55d9118a1?w=800&q=80" alt="Silicone render exterior finish" class="service-image">
+<p>Expert external rendering to protect and enhance your property. We offer traditional sand and cement renders as well as modern <strong>Silicone Render</strong> – a durable, breathable, and water-resistant solution that comes in a wide range of colours. It not only looks great but also protects your walls from the elements for years to come.</p>
+
+<div class="before-after">
+    <div>
+        <div class="label">Before</div>
+        <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?w=400&q=80" alt="Before - bare brick wall">
+    </div>
+    <div>
+        <div class="label">After</div>
+        <img src="https://images.unsplash.com/photo-1592428714113-342d4398054d?w=400&q=80" alt="After - smooth rendered exterior">
+    </div>
+</div>
+</div>
+
+<!-- Service 3: Lime Plastering -->
+<div id="limeplastering" class="service-section">
+<h2>Lime Plastering</h2>
+<img src="https://images.unsplash.com/photo-1580693815206-b4a5b543ed2e?w=800&q=80" alt="Traditional lime plastering" class="service-image">
+<p>Traditional lime plastering is ideal for period properties, listed buildings, and stone walls. Unlike modern plaster, lime is breathable and flexible, allowing moisture to escape naturally which helps prevent damp, cracks, and damage to older structures. We use time-honoured techniques to restore and maintain the character of your property.</p>
+
+<div class="before-after">
+    <div>
+        <div class="label">Before</div>
+        <img src="https://images.unsplash.com/photo-1517502884422-41ead9e24903?w=400&q=80" alt="Before - old stone wall">
+    </div>
+    <div>
+        <div class="label">After</div>
+        <img src="https://images.unsplash.com/photo-1574362848149-114968633394?w=400&q=80" alt="After - lime finished wall">
+    </div>
+</div>
+</div>
+
+<!-- Service 4: Dry Lining -->
+<div id="drylining" class="service-section">
+<h2>Dry Lining</h2>
+<img src="https://images.unsplash.com/photo-1567696111471-11809d7c6c6d?w=800&q=80" alt="Dry lining and plasterboarding" class="service-image">
+<p>Fast and efficient installation of plasterboard (drywall) to create new internal walls, insulate rooms, and achieve perfectly straight surfaces. Dry lining is perfect for modernising properties, improving thermal efficiency, and adding soundproofing – all with minimal mess and disruption.</p>
+
+<div class="before-after">
+    <div>
+        <div class="label">Before</div>
+        <img src="https://images.unsplash.com/photo-1531821400658-295241f5f7ce?w=400&q=80" alt="Before - metal stud framework">
+    </div>
+    <div>
+        <div class="label">After</div>
+        <img src="https://images.unsplash.com/photo-1581858769423-336d1239d325?w=400&q=80" alt="After - boarded and finished wall">
+    </div>
+</div>
+</div>
+
+<!-- Service 5: Micro Cement -->
+<div id="microcement" class="service-section">
+<h2>Micro Cement</h2>
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="Micro cement seamless finish" class="service-image">
+<p>Modern seamless decorative coating perfect for floors, walls, bathrooms, kitchens, and worktops. Micro cement is extremely durable, waterproof, and creates a sleek, contemporary look with no visible joints. It can be applied directly over existing surfaces to transform your space quickly and effectively.</p>
+
+<div class="before-after">
+    <div>
+        <div class="label">Before</div>
+        <img src="https://images.unsplash.com/photo-1560184897-690261092354?w=400&q=80" alt="Before - old tiled surface">
+    </div>
+    <div>
+        <div class="label">After</div>
+        <img src="https://images.unsplash.com/photo-1533094506317-8330201e18d9?w=400&q=80" alt="After - smooth cement finish">
+    </div>
+</div>
+</div>
+
+<!-- Service 6: Floor Levelling -->
+<div id="floorlevelling" class="service-section">
+<h2>Floor Levelling</h2>
+<img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Professional floor levelling" class="service-image">
+<p>A perfect floor starts with a perfect base. We use high-quality self-levelling compounds to smooth and level subfloors, eliminating bumps, dips, and unevenness. This ensures your final flooring – whether tiles, wood, laminate, or carpet – fits perfectly and lasts for years.</p>
+
+<div class="before-after">
+    <div>
+        <div class="label">Before</div>
+        <img src="https://images.unsplash.com/photo-1517678110174-94301350110d?w=400&q=80" alt="Before - uneven concrete floor">
+    </div>
+    <div>
+        <div class="label">After</div>
+        <img src="https://images.unsplash.com/photo-1584622611765-752941698205?w=400&q=80" alt="After - perfectly smooth floor">
+    </div>
+</div>
+</div>
+
+<!-- Service 7: Kitchen Fitting -->
+<div id="kitchenfitting" class="service-section">
+<h2>Kitchen Fitting</h2>
+<img src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=800&q=80" alt="Modern fitted kitchen" class="service-image">
+<p>Complete kitchen installation service from start to finish. We handle everything from measuring and design to building work, plumbing, and fitting units, worktops, and appliances. Let us turn your dream kitchen into a reality.</p>
+
+<div class="before-after">
+    <div>
+        <div class="label">Before</div>
+        <img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?w=400&q=80" alt="Before - old kitchen">
+    </div>
+    <div>
+        <div class="label">After</div>
+        <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=400&q=80" alt="After - new modern kitchen">
+    </div>
+</div>
+</div>
+
+<!-- Service 8: Cellar Conversion -->
+<div id="cellarconversion" class="service-section">
+<h2>Cellar Conversion</h2>

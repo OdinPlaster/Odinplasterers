@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Odin Plasterers | Expert Rendering & Dry Lining</title>
+<style>
+:root {
+--primary: #000000;    /* Deep Black */
+--accent: #D4AF37;     /* Rich Gold */
+--light: #111111;      /* Dark Grey Sections */
+--text: #e0c989;       /* Light Gold Text */
+--border: #b8860b;     /* Darker Gold for borders */
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { 
+font-family: 'Segoe UI', sans-serif; 
+background: var(--primary); 
+color: var(--text); 
+line-height: 1.6; 
+/* Background texture + Logo watermark */
+background-image: 
+    url('https://www.transparenttextures.com/patterns/black-paper.png'),
+    url('https://i.postimg.cc/qqgDj06s/1B3C9FBD-508A-47C6-99AA-59847FA3393B.png');
+background-repeat: repeat, no-repeat;
+background-position: top left, center center;
+background-size: auto, 40%;
+background-attachment: fixed, fixed;
+position: relative;
+}
+
+/* Dark overlay */
+body::before {
+content: '';
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: rgba(0,0,0,0.85);
+z-index: -1;
+}
+
+h1, h2, h3 { text-transform: uppercase; letter-spacing: 2px; color: var(--accent); font-weight: 900; }
+
+/* --- Header --- */
+header { 
+background: rgba(0,0,0,0.9); 
+padding: 1rem 5%; 
+display: flex; 
+justify-content: space-between; 
+align-items: center; 
+position: sticky; 
+top: 0; 
+z-index: 100; 
+border-bottom: 2px solid var(--border);
+box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+}
+
+.logo-container {
+height: 70px;
+}
+
+.logo-container img {
+height: 100%;
+width: auto;
+}
+
+nav a { 
+color: var(--text); 
+text-decoration: none; 
+margin-left: 25px; 
+font-weight: 600;
+text-transform: uppercase;
+font-size: 0.9rem;
+transition: color 0.3s;
+}
+
+nav a:hover { color: var(--accent); text-shadow: 0 0 10px rgba(212, 175, 55, 0.5); }
+
+/* --- Hero Section --- */
+.hero { 
+background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1599643454815-e71c549a739b?auto=format&fit=crop&q=80&w=1200'); 
+background-size: cover; 
+background-position: center; 
+padding: 120px 5%; 
+text-align: center; 
+border-bottom: 2px solid var(--border);
+}
+
+.hero h1 { font-size: 3.5rem; margin-bottom: 15px; color: var(--accent); text-shadow: 0 0 15px rgba(212, 175, 55, 0.5); }
+.hero h1 span { color: white; }
+.hero p { font-size: 1.2rem; max-width: 700px; margin: 0 auto; color: #ccc; }
+
+/* --- Buttons --- */
+.btn { 
+background: linear-gradient(45deg, var(--accent), #ffd700); 
+color: var(--primary); 
+padding: 15px 40px; 
+text-decoration: none; 
+font-weight: bold; 
+display: inline-block; 
+margin-top: 25px; 
+border: 1px solid var(--border);
+transition: all 0.3s;
+text-transform: uppercase;
+letter-spacing: 1px;
+box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.btn:hover {
+background: transparent;
+color: var(--accent);
+box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+}
+
+/* --- Sections --- */
+section { padding: 80px 5%; position: relative; z-index: 1; }
+
+.section-title { 
+text-align: center; 
+font-size: 2.5rem; 
+margin-bottom: 50px; 
+position: relative; 
+color: var(--accent);
+}
+
+.section-title:after {
+content: '';
+position: absolute;
+bottom: -10px;
+left: 50%;
+transform: translateX(-50%);
+width: 100px;
+height: 3px;
+background: linear-gradient(90deg, transparent, var(--accent), transparent);
+}
+
+/* --- About --- */
+#about { background: transparent; }
+.about-content { max-width: 800px; margin: 0 auto; text-align: center; color: #ccc; font-size: 1.1rem; }
+
+/* --- Services Grid --- */
+#services { background: transparent; }
+
+.grid { 
+display: grid; 
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+gap: 30px; 
+}
+
+.card { 
+background: rgba(17, 17, 17, 0.85); 
+padding: 40px 25px; 
+text-align: center;
+border: 1px solid #222;
+border-top: 4px solid var(--accent);
+box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+transform: translateY(-5px);
+box-shadow: 0 10px 25px rgba(212, 175, 55, 0.2);
+}
+
+.card a {
+color: var(--accent);
+text-decoration: none;
+}
+
+/* --- Gallery --- */
+#gallery { background: transparent; }
+.gallery-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 15px;
+}
+.gallery-item {
+height: 200px;
+background: #1a1a1a;
+display: flex;
+align-items: center;
+justify-content: center;
+color: var(--accent);
+border: 1px solid #333;
+}
+
+/* --- Contact --- */
+#contact { 
+background: rgba(17, 17, 17, 0.85); 
+text-align: center;
+border-top: 2px solid var(--border);
+}
+
+.contact-details { margin-top: 30px; font-size: 1.2rem; line-height: 2; color: #ccc; }
+.contact-details strong { color: var(--accent); }
+
+/* --- Footer --- */
+footer { 
+text-align: center; 
+padding: 25px; 
+font-size: 0.9rem; 
+background: #000; 
+color: #666;
+border-top: 1px solid #222;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo-container">
+    <img src="https://i.postimg.cc/qqgDj06s/1B3C9FBD-508A-47C6-99AA-59847FA3393B.png" alt="Odin Plasterers Logo">
+</div>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1>Quality <span>Finishes</span> Guaranteed</h1>
+<p>Specialists in Rendering, Dry Lining, Flooring Solutions and Complete Property Renovations.</p>
+<a href="tel:07359822607" class="btn">CALL NOW</a>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Us</h2>
+<div class="about-content">
+    <p>At Odin Plasterers, we pride ourselves on delivering high-quality workmanship with a professional finish. <strong>With over 50 years combined experience</strong>, we handle projects of all sizes, from small repairs to large commercial developments. We are dedicated to reliability, cleanliness, and getting the job done right first time.</p>
+</div>
+</section>
+
+<section id="services">
+<h2 class="section-title">Our Services</h2>
+<div class="grid">
+
+    <div class="card">
+        <a href="services.html#skimming">
+            <h3>Skimming & Interior Walls</h3>
+            <p>Perfectly smooth finishes ready for decorating.</p>
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="services.html#rendering">
+            <h3>Rendering</h3>
+            <p>Expert external rendering including Silicone Render.</p>
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="services.html#limeplastering">
+            <h3>Lime Plastering</h3>
+            <p>Traditional methods for period and stone properties.</p>
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="services.html#drylining">
+            <h3>Dry Lining</h3>
+            <p>Fast installation of plasterboard and insulation.</p>
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="services.html#microcement">
+            <h3>Micro Cement</h3>
+            <p>Modern seamless finishes for floors and walls.</p>
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="services.html#floorlevelling">
+            <h3>Floor Levelling</h3>
+            <p>Perfectly flat surfaces ready for any flooring.</p>
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="services.html#kitchenfitting">
+            <h3>Kitchen Fitting</h3>
+            <p>Complete installation from design to finish.</p>
+        </a>
+    </div>
+    
+    <div class="card">
+        <a href="services.html#cellarconversion">
+            <h3>Cellar Conversion</h3>
+            <p>Transform damp spaces into beautiful usable rooms.</p>
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="services.html#dampsurveying">
+            <h3>Damp Surveying</h3>
+            <p>Specialist surveys to identify and cure damp problems.</p>
+        </a>
+    </div>
+
+</div>
+</section>
+
+<section id="gallery">
+<h2 class="section-title">Our Work</h2>
+<div class="gallery-grid">
+    <div class="gallery-item">[ Photo 1 ]</div>
+    <div class="gallery-item">[ Photo 2 ]</div>
+    <div class="gallery-item">[ Photo 3 ]</div>
+    <div class="gallery-item">[ Photo 4 ]</div>
+</div>
+<p style="text-align:center; margin-top:20px; color:#777;">*You can replace these boxes with your actual photos later.*</p>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact Us</h2>
+<p>Ready to start your project? Get in touch today for a free estimate!</p>
+<div class="contact-details">
+    <p><strong>Phone:</strong> 07359 822607</p>
+    <p><strong>Email:</strong> odinplasterers@gmail.com</p>
+</div>
+<a href="mailto:odinplasterers@gmail.com" class="btn">EMAIL US</a>
+</section>
+
+<footer>
+&copy; 2024 Odin Plasterers. All rights reserved.
+</footer>
+
+</body>
+</html>
